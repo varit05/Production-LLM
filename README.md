@@ -13,3 +13,38 @@ And then wrapping all of that:
 
 1. **Infrastructure** -- latency, caching, rate limiting, model routing
 2. **Feedback loops** -- how the system improves over time
+
+** Steps to run the project**
+
+Install dependancies using pnpm
+```
+pnpm install
+```
+
+Start project with
+```
+pnpm run start
+```
+
+
+**Project starter steps from scratch**
+
+Create a NodeJS project by scaffolding the package.json file 
+```
+npm init -y
+```
+
+Install LangChain and LangGraph [dependancy](https://docs.langchain.com/oss/javascript/langgraph/install)
+```
+pnpm add @langchain/langgraph @langchain/core
+```
+
+To use LangGraph you will usually want to access LLMs and define tools
+```
+pnpm add langchain
+```
+
+Add typescript support to the project
+```
+npx tsconfig.json
+```
