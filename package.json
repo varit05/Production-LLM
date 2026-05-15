@@ -19,11 +19,17 @@
   },
   "homepage": "https://github.com/varit05/Production-LLM#readme",
   "dependencies": {
+    "@langchain/anthropic": "^1.3.29",
     "@langchain/core": "^1.1.46",
     "@langchain/langgraph": "^1.3.0",
+    "@langchain/ollama": "^1.2.7",
+    "@langchain/openai": "^1.4.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
     "langchain": "^1.4.0"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "nodemon": "^3.1.14",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
